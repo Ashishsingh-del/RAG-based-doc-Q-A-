@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+data/uploads/
+data/faiss_index/
+data/document_registry.json
+*.faiss
+*.pkl
+.DS_Store
